@@ -86,3 +86,7 @@ Use the [API documentation](https://docs.prefetch.io) for available fields and c
 ## Tests
 
 Run `npm test`. Tests use a local HTTP server and a dummy key.
+
+## License
+
+[MIT](LICENSE)

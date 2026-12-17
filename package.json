@@ -2,6 +2,7 @@
   "name": "@prefetch/sdk",
   "version": "0.1.0",
   "description": "Prefetch API client for Node.js and TypeScript",
+  "license": "MIT",
   "repository": "github:Prefetch-io/prefetch-typescript",
   "type": "module",
   "main": "./dist/index.js",
