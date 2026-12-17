@@ -1,0 +1,30 @@
+{
+  "name": "@prefetch/sdk",
+  "version": "0.1.0",
+  "description": "Prefetch API client for Node.js and TypeScript",
+  "repository": "github:Prefetch-io/prefetch-typescript",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "test": "npm run build && tsc --strict --module nodenext --target es2022 --noEmit test/examples.ts && node --test test/client.test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/node": "^22.0.0"
+  }
+}
